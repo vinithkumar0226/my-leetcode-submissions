@@ -1,2 +1,2 @@
 # my-leetcode-submissions
-My leetcode problem solving using Java
+My leetcode problem solving.
