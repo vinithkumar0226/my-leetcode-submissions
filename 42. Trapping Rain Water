@@ -1,0 +1,29 @@
+class Solution {
+    public int trap(int[] height) {
+        int n=height.length;
+        int sum=0;
+        int[] lsa=new int[n];
+        int[] rsa=new int[n];
+        lsa[0]=height[0];
+        rsa[n-1]=height[n-1];
+        for(int i=1;i<n;i++){
+            if(lsa[i-1]>height[i]){
+                lsa[i]=lsa[i-1];
+            }
+            else{
+                lsa[i]=height[i];
+            }
+        }
+        for (int i=n-2;i>=0;i--){
+            if(rsa[i+1]>height[i]){
+                rsa[i]=rsa[i+1];
+            }else{
+                rsa[i]=height[i];
+            }
+        }
+        for(int i=0;i<n;i++){
+            sum+=Math.min(lsa[i],rsa[i])-height[i];
+        }
+        return sum;
+    }
+}
