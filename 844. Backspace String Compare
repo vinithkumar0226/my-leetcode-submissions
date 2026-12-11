@@ -1,0 +1,27 @@
+import java.util.Stack;
+
+class Solution {
+    public boolean backspaceCompare(String s, String t) {
+        Stack<Character> c1 = new Stack<>();
+        Stack<Character> c2 = new Stack<>();
+        for (char c : s.toCharArray()) {
+            if (c == '#') {
+                if (!c1.isEmpty()) {
+                    c1.pop();
+                }
+            } else {
+                c1.push(c);
+            }
+        }
+        for (char c : t.toCharArray()) {
+            if (c == '#') {
+                if (!c2.isEmpty()) {
+                    c2.pop();
+                }
+            } else {
+                c2.push(c);
+            }
+        }
+        return c1.equals(c2);
+    }
+}
