@@ -1,2 +1,3 @@
 # my-leetcode-submissions
-My leetcode problem solving.
+This repository contains all the problems that I have solved in various platforms. 
+
