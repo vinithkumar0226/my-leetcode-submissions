@@ -1,0 +1,23 @@
+class Solution {
+    public int LCM(int n1, int n2) {
+        if(n1==1){
+            return n2;
+        }else if(n2==1){
+            return n1;
+        }else{
+            int n=Math.max(n1,n2);
+            int m=Math.min(n1,n2);
+            int i=1;
+            int x=n1;
+            while(i>0){
+                x=i*n;
+                if(x%m==0){
+                    return x;
+                }
+                i++;
+            }
+        }
+        return 0;
+
+    }
+}
